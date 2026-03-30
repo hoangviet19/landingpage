@@ -147,7 +147,7 @@ function Header() {
 
 function Hero() {
   return (
-    <section className="relative bg-[#f3f7fa] overflow-hidden">
+    <section className="relative bg-[#f3f7fa] overflow-hidden min-h-[560px] sm:min-h-[640px] lg:min-h-[760px]">
       <img src={ASSETS.hero.imgEllipse12} alt="" aria-hidden="true" className="absolute left-[1740px] top-[538px] size-[215px]" loading="lazy" />
       <img src={ASSETS.hero.imgEllipse11} alt="" aria-hidden="true" className="absolute left-[-120px] top-[-103px] size-[215px]" loading="lazy" />
 
@@ -166,7 +166,7 @@ function Hero() {
         loading="lazy"
       />
 
-      <div className="relative mx-auto w-full max-w-[1920px]">
+      <div className="relative mx-auto w-full max-w-[1920px] h-full">
         <div className="absolute left-0 right-0 mx-auto top-[100px] w-full max-w-[738px] px-4 lg:left-[208px] lg:right-auto lg:mx-0 lg:top-[113px] lg:px-0">
           <div className="inline-flex items-center gap-[8px] rounded-[30px] border border-[#d6efff] bg-[#edf9ff] px-[17px] py-[9px]">
             <img src={ASSETS.hero.imgSparkles} alt="" aria-hidden="true" className="size-[16px]" loading="lazy" />
